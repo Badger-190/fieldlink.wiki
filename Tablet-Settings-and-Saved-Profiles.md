@@ -36,6 +36,8 @@ Mission-managed slots retain their configured role; loading a file or choosing a
 
 ### Appearance and layouts
 
+See [Custom Themes and Device Layouts](Custom-Themes-and-Device-Layouts) for full authoring attributes, item binding and provider examples.
+
 - **UI appearance** selects an installed compatible appearance theme. **Built-in appearance** uses Fieldlink's built-in theme.
 - **Device layouts** selects an installed compatible layout provider. **Fieldlink layouts** selects the standard provider preference.
 - **Use Default Theme**, when offered to an eligible account, switches its account-specific appearance to the standard theme.

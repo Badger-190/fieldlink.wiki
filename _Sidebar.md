@@ -27,6 +27,7 @@
 - [Armor Crew and Platoon Management](Armor-Crew-and-Platoon-Management)
 - [Command Overview and Announcements](Command-Overview-and-Announcements)
 - [Tablet Settings and Saved Profiles](Tablet-Settings-and-Saved-Profiles)
+- [Custom Themes and Device Layouts](Custom-Themes-and-Device-Layouts)
 - [Configuration and Scripting](Configuration-and-Scripting)
 
 **Project links**

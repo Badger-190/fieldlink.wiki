@@ -37,6 +37,7 @@ Fieldlink provides its own native voice transport and audio playback. It does no
 - [Armor Crew and Platoon Management](Armor-Crew-and-Platoon-Management): assign crews, link platoons, manage types and templates, and configure Armor roles with code examples.
 - [Command Overview and Announcements](Command-Overview-and-Announcements): inspect formations, send announcements, track acknowledgments, and configure command roles with code examples.
 - [Tablet Settings and Saved Profiles](Tablet-Settings-and-Saved-Profiles): customize shortcuts, map and audio preferences, save named setups, and understand restoration and storage with code examples.
+- [Custom Themes and Device Layouts](Custom-Themes-and-Device-Layouts): select appearances and layouts, bind custom equipment, and author theme/provider addons with config and code examples.
 
 ## What does Fieldlink do?
 
