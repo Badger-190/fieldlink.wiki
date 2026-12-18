@@ -19,6 +19,7 @@ Practical examples for mission makers and addon authors, checked against Fieldli
 | UI customization | [Layouts and appearance examples below](#custom-device-layouts-and-appearance) |
 | OrBat and squad management | [Company and slot attributes, role settings and Eden scripting](OrBat-and-Squad-Management#code-examples) |
 | Op Board | [Private module drafts, plan validation, file export and opening examples](Op-Board#code-examples) |
+| BFT and map markers | [Tracking settings, vehicle labels, marker requests, drawing validation and grids](BFT-and-Map-Markers#code-examples) |
 | Radio Net Plans and presets | [Module attributes, station conversion and personal-channel examples](Radio-Net-Plans-and-Presets#code-examples) |
 | EMP integration | [Player use, Eden/Zeus setup, protection, devices and scripting](EMP) |
 

@@ -42,6 +42,8 @@ General apps include **Blue Force Tracker, Messages, Intel Library, UAV, Helmet 
 
 ## Blue Force Tracker (BFT)
 
+See [BFT and Map Markers](BFT-and-Map-Markers) for tracking rules, marker sharing, drawing/debrief visibility, settings and code examples.
+
 Use BFT to navigate, view permitted friendly tracks, place markers, and display orders or operation plans.
 
 1. Open **Blue Force Tracker**, then pan and zoom the map.

@@ -26,6 +26,7 @@ Fieldlink provides its own native voice transport and audio playback. It does no
 - [Configuration and Scripting](Configuration-and-Scripting): equipment, config attributes, mission setup and supported code examples.
 - [OrBat and Squad Management](OrBat-and-Squad-Management): organize companies and squads, assign mission roles and duties, and configure Eden plans with scripting examples.
 - [Op Board](Op-Board): draw phased operation plans, share portable files, publish to a side, and use module attributes and code examples.
+- [BFT and Map Markers](BFT-and-Map-Markers): track friendlies, create and share markers, draw annotations, and configure visibility with code examples.
 
 ## What does Fieldlink do?
 

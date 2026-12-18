@@ -16,6 +16,7 @@
 - [Radio Net Plans and Presets](Radio-Net-Plans-and-Presets)
 - [OrBat and Squad Management](OrBat-and-Squad-Management)
 - [Op Board](Op-Board)
+- [BFT and Map Markers](BFT-and-Map-Markers)
 - [Configuration and Scripting](Configuration-and-Scripting)
 
 **Project links**
