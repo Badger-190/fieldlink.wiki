@@ -13,7 +13,7 @@ Practical examples for mission makers and addon authors, checked against Fieldli
 | Signal Tool and hacking | [Items, jammer attributes, event counters and server tower control](Signal-Tool-Jamming-and-Hacking#configuration-and-scripting-examples) |
 | Beacons | [Supply crates, custom vehicle beacon selection and personal beacon families](Rescue-Beacons#mission-maker-and-addon-author-examples) |
 | UI customization | [Layouts and appearance examples below](#custom-device-layouts-and-appearance) |
-| EMP integration | [Custom devices and server activation below](#emp-device-example) |
+| EMP integration | [Player use, Eden/Zeus setup, protection, devices and scripting](EMP) |
 
 ## Where each kind of example belongs
 
@@ -102,6 +102,8 @@ The complete [theme addon example](https://github.com/Badger-190/fieldlink/tree/
 Players select installed themes under **Tablet > Settings > UI appearance**. Appearance covers tablet, SR/LR and programmer surfaces, not every phone/music/HUD/map screen. It does not change interaction geometry or equipment models, and installing an addon does not automatically select its theme.
 
 ## EMP device example
+
+See the [full EMP guide](EMP) for player use, module/protection attributes, recovery, direct pulses and adapter APIs.
 
 EMP source fields use the **`lf_`** prefix. Protection fields use **`fl_`**. Keep that spelling distinction.
 

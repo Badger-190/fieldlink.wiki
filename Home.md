@@ -17,6 +17,7 @@ Fieldlink provides its own native voice transport and audio playback. It does no
 - [Communications Tablet](Communications-Tablet): learn the apps, roles, planning tools, and saved setups.
 - [Signal Tool, Jamming and Hacking](Signal-Tool-Jamming-and-Hacking): locate jammer signals, operate jammers, and complete hacking objectives.
 - [Rescue Beacons](Rescue-Beacons): deploy, track, and recover vehicle and personal beacons.
+- [EMP](EMP): activate devices, configure protection and recovery, and integrate mission scripts.
 - [Configuration and Scripting](Configuration-and-Scripting): equipment, config attributes, mission setup and supported code examples.
 
 ## What does Fieldlink do?

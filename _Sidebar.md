@@ -8,6 +8,7 @@
 - [Communications Tablet](Communications-Tablet)
 - [Signal Tool, Jamming and Hacking](Signal-Tool-Jamming-and-Hacking)
 - [Rescue Beacons](Rescue-Beacons)
+- [EMP](EMP)
 - [Configuration and Scripting](Configuration-and-Scripting)
 
 **Project links**
