@@ -28,6 +28,7 @@ Fieldlink provides its own native voice transport and audio playback. It does no
 - [Op Board](Op-Board): draw phased operation plans, share portable files, publish to a side, and use module attributes and code examples.
 - [BFT and Map Markers](BFT-and-Map-Markers): track friendlies, create and share markers, draw annotations, and configure visibility with code examples.
 - [Orders and Support Requests](Orders-and-Support-Requests): issue player orders, coordinate human support providers, configure duties and settings, and use SQF examples.
+- [UAVs and Helmet Cameras](UAVs-and-Helmet-Cameras): connect friendly drones, view squad camera feeds, and configure equipment and branch access with code examples.
 
 ## What does Fieldlink do?
 

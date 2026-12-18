@@ -89,6 +89,8 @@ The library respects access to the underlying intel. An empty library can simply
 
 ## Helmet Cameras
 
+See [UAVs and Helmet Cameras](UAVs-and-Helmet-Cameras) for equipment setup, eligibility, configuration and code examples.
+
 1. Give the intended source a **Fieldlink Helmet Camera** (`fieldlink_helmetCamera`) in their inventory.
 2. Enable **Picture-in-Picture** in your Arma video settings.
 3. Open **Helmet Cameras** and select an available squad member.
@@ -99,6 +101,8 @@ Sources must be alive, on your side, in your actual Arma group, and carrying the
 Leaving the app or closing the tablet stops the feed. Losing the source, equipment, or group eligibility makes it unavailable. This is a live view; the app does not record footage or add zoom, thermal, or night-vision controls.
 
 ## UAV
+
+See [UAVs and Helmet Cameras](UAVs-and-Helmet-Cameras#use-the-uav-app) for the complete workflow and additional drone-class settings.
 
 The UAV app lists eligible friendly drones for your selected branch:
 

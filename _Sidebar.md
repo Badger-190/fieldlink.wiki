@@ -18,6 +18,7 @@
 - [Op Board](Op-Board)
 - [BFT and Map Markers](BFT-and-Map-Markers)
 - [Orders and Support Requests](Orders-and-Support-Requests)
+- [UAVs and Helmet Cameras](UAVs-and-Helmet-Cameras)
 - [Configuration and Scripting](Configuration-and-Scripting)
 
 **Project links**
