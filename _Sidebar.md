@@ -9,6 +9,7 @@
 - [Signal Tool, Jamming and Hacking](Signal-Tool-Jamming-and-Hacking)
 - [Rescue Beacons](Rescue-Beacons)
 - [EMP](EMP)
+- [Music Player and Speakers](Music-Player-and-Speakers)
 - [Configuration and Scripting](Configuration-and-Scripting)
 
 **Project links**

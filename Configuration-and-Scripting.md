@@ -12,6 +12,7 @@ Practical examples for mission makers and addon authors, checked against Fieldli
 | Tablet | [Inventory, company/squad module setup and custom tablet items](Communications-Tablet#mission-maker-and-addon-author-examples) |
 | Signal Tool and hacking | [Items, jammer attributes, event counters and server tower control](Signal-Tool-Jamming-and-Hacking#configuration-and-scripting-examples) |
 | Beacons | [Supply crates, custom vehicle beacon selection and personal beacon families](Rescue-Beacons#mission-maker-and-addon-author-examples) |
+| Music and speakers | [Inventory/classes, custom deployment, local UI and vehicle cabin mappings](Music-Player-and-Speakers#mission-equipment-and-object-examples) |
 | UI customization | [Layouts and appearance examples below](#custom-device-layouts-and-appearance) |
 | EMP integration | [Player use, Eden/Zeus setup, protection, devices and scripting](EMP) |
 
