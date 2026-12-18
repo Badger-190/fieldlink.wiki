@@ -61,6 +61,8 @@ If the server enables **All Units**, the toggle expands the view to same-side le
 
 ## Messages
 
+See [Messages and Intel Library](Messages-and-Intel-Library) for delivery rules, limits, setup and code examples.
+
 1. Choose an online same-side tablet user, a squad, or the side network.
 2. Type a message, optionally attach your current position, and send it.
 3. Select a received position attachment to open BFT at that location.
@@ -80,6 +82,8 @@ These are read-only views of your current organization.
 These views show applied organization, not a leader's unsaved draft. Aircraft type and crew labels do not prove that a vehicle has suitable weapons, supplies, or passenger capacity.
 
 ## Intel Library
+
+See [Messages and Intel Library](Messages-and-Intel-Library#read-the-intel-library) for diary integration, Communication Intel attributes and recordings.
 
 Open **Intel Library**, select a title, and read the available entry. Use **Refresh** to discover newly available intel and the page controls to browse longer lists.
 

@@ -19,6 +19,7 @@
 - [BFT and Map Markers](BFT-and-Map-Markers)
 - [Orders and Support Requests](Orders-and-Support-Requests)
 - [UAVs and Helmet Cameras](UAVs-and-Helmet-Cameras)
+- [Messages and Intel Library](Messages-and-Intel-Library)
 - [Configuration and Scripting](Configuration-and-Scripting)
 
 **Project links**

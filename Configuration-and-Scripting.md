@@ -22,6 +22,7 @@ Practical examples for mission makers and addon authors, checked against Fieldli
 | BFT and map markers | [Tracking settings, vehicle labels, marker requests, drawing validation and grids](BFT-and-Map-Markers#code-examples) |
 | Orders and support requests | [Duty setup, support settings, order validation and transport requests](Orders-and-Support-Requests#code-examples) |
 | UAVs and helmet cameras | [Equipment, additional UAV classes, eligibility checks and local connection examples](UAVs-and-Helmet-Cameras#code-examples) |
+| Messages and Intel Library | [Message requests, diary intel, audio catalogue and server intel awards](Messages-and-Intel-Library#code-examples) |
 | Radio Net Plans and presets | [Module attributes, station conversion and personal-channel examples](Radio-Net-Plans-and-Presets#code-examples) |
 | EMP integration | [Player use, Eden/Zeus setup, protection, devices and scripting](EMP) |
 
