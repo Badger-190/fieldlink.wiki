@@ -199,6 +199,8 @@ Applying Infantry personnel or Armor crew assignments can change actual Arma gro
 
 ### Attachments & Engineers
 
+See [Attachments and Engineers](Attachments-and-Engineers) for exact role/roster requirements, BFT behavior, configuration limits and code examples.
+
 Eligible roster managers reach **Attachments & Engineers** from their assignment app. Infantry squad leaders can attach eligible Mechanized crews; either leader can detach them. The link shares relevant BFT positions without merging groups. Tank and Artillery crews are not Mechanized attachments.
 
 Leaders can assign Engineer / Recovery duty to eligible personnel or crews. The **Engineer** app lets those players advertise **Repair, Rearm, Recovery, and Refuel** services. These are service labels, not automatic repairs or inventory checks. Eligible engineer positions are shown to friendly tablet users.

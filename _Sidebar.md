@@ -21,6 +21,7 @@
 - [UAVs and Helmet Cameras](UAVs-and-Helmet-Cameras)
 - [Messages and Intel Library](Messages-and-Intel-Library)
 - [Squad Medical and MASCAL Alerts](Squad-Medical-and-MASCAL)
+- [Attachments and Engineers](Attachments-and-Engineers)
 - [Configuration and Scripting](Configuration-and-Scripting)
 
 **Project links**

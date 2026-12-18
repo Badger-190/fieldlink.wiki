@@ -31,6 +31,7 @@ Fieldlink provides its own native voice transport and audio playback. It does no
 - [UAVs and Helmet Cameras](UAVs-and-Helmet-Cameras): connect friendly drones, view squad camera feeds, and configure equipment and branch access with code examples.
 - [Messages and Intel Library](Messages-and-Intel-Library): send text and position snapshots, recover and read intel, and configure mission records and recordings with code examples.
 - [Squad Medical and MASCAL Alerts](Squad-Medical-and-MASCAL): read patient information, send casualty alerts, and configure medic access with code examples.
+- [Attachments and Engineers](Attachments-and-Engineers): attach Mechanized crews, assign Engineer duties, advertise services, and use authorized scripting examples.
 
 ## What does Fieldlink do?
 
