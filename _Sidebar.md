@@ -4,6 +4,7 @@
 - [Getting Started](Getting-Started)
 - [Server Setup](Server-Setup)
 - [Radios and Channels](Radios-and-Channels)
+- [Communications Tablet](Communications-Tablet)
 
 **Project links**
 
