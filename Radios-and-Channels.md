@@ -1,0 +1,96 @@
+# Radios and Channels
+
+Fieldlink gives short-range and long-range radios separate **primary (PRI)** and **additional (ADD)** receivers. A saved personal channel selects a pair of frequencies and their optional protection codes.
+
+If you have not configured your audio or made a first call, start with [Getting Started](Getting-Started).
+
+## Choose a radio
+
+| Radio family | Standard inventory item | Frequency band | Default nominal range | Open control |
+| --- | --- | --- | --- | --- |
+| Short range (SR) | Fieldlink 152 | 100.0 to 512.0 MHz | 5 km | Ctrl + P |
+| Long range (LR) | Fieldlink Long Range Radio, shown as the LR-20 | 30.0 to 99.9 MHz | 20 km | Alt + P |
+
+Frequencies use 0.1 MHz steps. Nominal range is a baseline, not guaranteed reception: mission coefficients, custom equipment, terrain, obstructions, boosters, relay routing, and jamming can change the result.
+
+You need the appropriate usable equipment. The short-range and long-range bands do not overlap, so an SR radio cannot tune to an LR frequency.
+
+## Program a personal channel
+
+1. Open the radio for the family you want to configure.
+2. Use **SHOW PROGRAMMER** if the panel is hidden, then open **Channels**.
+3. Edit an existing row or choose **Add Channel**.
+4. Enter a channel name, PRI frequency, ADD frequency, and any required four-digit codes. Both frequencies must be within that family's band. Leave a code blank to disable protection for that slot.
+5. Save the edit.
+6. Use **Swap** on the channel row to tune the selected radio to that PRI/ADD pair.
+
+Each family starts with ten editable slots and supports up to **128 channels**. The displayed channel number and name identify the selected personal entry. **SWITCHING** means the server has not yet acknowledged the retune.
+
+Editing a channel does not select it. Swap preserves master volume, ear settings, and speaker mode. Manual frequency entry remains available on the radio; it displays **MANUAL** and does not overwrite a saved personal channel.
+
+Protection codes are part of the receiver configuration. Coordinate the frequency, code, and protection state with the people you intend to contact. Treat these as gameplay controls, not a promise of secure real-world communications.
+
+## Transmit on PRI or ADD
+
+| Transmission | Default control |
+| --- | --- |
+| SR primary | Caps Lock |
+| SR additional | Ctrl + Caps Lock |
+| LR primary | Alt + Caps Lock |
+| LR additional | Ctrl + Alt + Caps Lock |
+
+Hold the appropriate control while speaking, then release it. The transmit overlay identifies the radio family, slot, channel, and actual frequencies. It does not confirm that another player received you.
+
+The four bindings are implemented through ordinary interface screens, including the tablet and ACE treatment/repair dialogs. ACE Arsenal and vanilla Arsenal explicitly block radio PTT. Equipment availability, microphone mute, and the mission's communication policy still apply.
+
+## Monitor extra channels
+
+Click **Monitor** on a channel to include its **primary frequency** in automatic receive-only scanning. Click it again to remove it.
+
+- No separate Scan button or scan-toggle key is required.
+- Removing the last monitored channel across both SR and LR stops scanning.
+- Your SR PRI, SR ADD, LR PRI, and LR ADD receivers retain priority and can remain audible together when available.
+- Scanning holds one conversation at a time and resumes after roughly 0.7 seconds of quiet. Traffic on an active receiver takes priority over scanned traffic.
+- PTT always transmits on your selected radio's PRI or ADD. It does not transmit on whichever channel the scanner happens to hear.
+
+The **Monitoring** counter counts selected rows across all pages of the displayed family. Rows sharing the same frequency and code still count separately, while the scanner deduplicates the receiver frequencies.
+
+Monitoring respects normal equipment availability, protection codes, range, propagation, and jamming. New players start without monitored channels; saved monitor choices resume when restored.
+
+## Adjust listening controls
+
+The programmer's **Audio** tab provides independent PRI/ADD volume trims, ear routing, and optional priority listening. Priority lowers other active streams to 35 percent and starts off each mission. Channel switching preserves these listening controls.
+
+Channel and audio shortcuts are rebindable under **Configure > Controls > Configure Addons > Fieldlink / Radios**:
+
+| Action | Default control |
+| --- | --- |
+| Previous / next SR channel | Alt + Left / Right |
+| Previous / next LR channel | Ctrl + Alt + Left / Right |
+| Select SR channels 1 through 10 | Alt + 1 through Alt + 0 |
+| Select LR channels 1 through 10 | Ctrl + Alt + 1 through Ctrl + Alt + 0 |
+
+Later channels are available through cycling and the programmer. Volume, ear-cycling, and priority shortcuts are initially unbound. Channel shortcuts are gameplay controls and are suppressed while a dialog is open; use the programmer controls in the radio dialog.
+
+## Save and restore
+
+Personal channel plans, Monitor choices, and volume trims use Fieldlink's local encrypted saves folder beside the DLL. CBA continues to manage addon settings and keybindings separately.
+
+With ACE interactions available, open **Self Interaction > Fieldlink radios**:
+
+- **Save radio settings** creates an explicit snapshot including radio settings, both personal channel plans, Monitor choices, and selected channel identities.
+- **Restore radio settings** restores that snapshot. It appears when a saved snapshot exists.
+
+Autosaved channel edits do not replace your explicit snapshot. Older snapshots without channel data still restore radio settings while leaving the current personal plans intact. The explicit self-interaction entry point is ACE-specific; do not look for an equivalent vanilla scroll action in this build.
+
+## Personal channels versus mission radio plans
+
+The carried-radio programmer now shows **personal channels only**. Older instructions describing mission presets or a separate Frequencies tab in that programmer are superseded.
+
+**Radio Net Plan** remains available to mission makers for fixed and placed radio programming. Those authored records are not automatically prepended to each player's personal list. See the repository's [physical-radio documentation](https://github.com/Badger-190/fieldlink/blob/Dev/docs/Systems/World-Radios.md) for the placed-radio workflow.
+
+## Version and verification
+
+Checked against build **0.1.0.236**, December 18, 2026. Current code and automated checks support the behavior described here. UI scaling, rapid monitoring changes, saved-state restoration, delayed retunes, simultaneous reception, and dedicated-server/join-in-progress behavior still require in-game acceptance.
+
+Implementation references: [channel behavior and validation](https://github.com/Badger-190/fieldlink/blob/86ce4d3/docs/Systems/Radio-Channels.md), [programmer](https://github.com/Badger-190/fieldlink/blob/86ce4d3/addons/radios/functions/fnc_programmer.sqf), [channel shortcuts](https://github.com/Badger-190/fieldlink/blob/86ce4d3/addons/radios/functions/fnc_channelKeys.sqf), and [ACE save/restore actions](https://github.com/Badger-190/fieldlink/blob/86ce4d3/addons/compat_ace/functions/fnc_init.sqf).

@@ -8,6 +8,11 @@ Fieldlink provides its own native voice transport and audio playback. It does no
 
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3854082067) | [Source code](https://github.com/Badger-190/fieldlink) | [Report an issue](https://github.com/Badger-190/fieldlink/issues) | [Full change history](https://github.com/Badger-190/fieldlink/blob/Dev/docs/Changelog/Full-Change-History.md)
 
+## Start here
+
+- [Getting Started](Getting-Started): install Fieldlink, configure audio, and make your first radio call.
+- [Radios and Channels](Radios-and-Channels): tune radios, program channels, monitor traffic, and save settings.
+
 ## What does Fieldlink do?
 
 ### Voice and radio communications
