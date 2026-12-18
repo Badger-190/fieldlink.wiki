@@ -246,6 +246,8 @@ Battlefield Commanders can send announcements to the offered side, branch, forma
 
 ## Settings and saved setups
 
+See [Tablet Settings and Saved Profiles](Tablet-Settings-and-Saved-Profiles) for settings controls, named-save behavior, storage, configuration and code examples.
+
 Settings lets you:
 
 - Change branch or request another role when the mission permits it.
