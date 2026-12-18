@@ -8,7 +8,7 @@
 - [Communications Tablet](Communications-Tablet)
 - [Signal Tool, Jamming and Hacking](Signal-Tool-Jamming-and-Hacking)
 - [Rescue Beacons](Rescue-Beacons)
-- [Configuration and Scripting](Configuration-and-Scripting): equipment, config attributes, mission setup and supported code examples.
+- [Configuration and Scripting](Configuration-and-Scripting)
 
 **Project links**
 
