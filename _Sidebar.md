@@ -13,6 +13,7 @@
 - [Phone](Phone)
 - [Radio Boosters and Relay Towers](Radio-Boosters-and-Relay-Towers)
 - [Placed Radios and Handsets](Placed-Radios-and-Handsets)
+- [Radio Net Plans and Presets](Radio-Net-Plans-and-Presets)
 - [Configuration and Scripting](Configuration-and-Scripting)
 
 **Project links**

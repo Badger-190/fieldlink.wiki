@@ -87,7 +87,7 @@ Autosaved channel edits do not replace your explicit snapshot. Older snapshots w
 
 The carried-radio programmer now shows **personal channels only**. Older instructions describing mission presets or a separate Frequencies tab in that programmer are superseded.
 
-**Radio Net Plan** remains available to mission makers for fixed and placed radio programming. Those authored records are not automatically prepended to each player's personal list. See the repository's [physical-radio documentation](https://github.com/Badger-190/fieldlink/blob/Dev/docs/Systems/World-Radios.md) for the placed-radio workflow.
+**Radio Net Plan** remains available to mission makers for fixed and placed radio programming. Those authored records are not automatically prepended to each player's personal list. See [Radio Net Plans and Presets](Radio-Net-Plans-and-Presets) for mission authoring, attributes and code examples.
 
 For booster placement and relay-network setup, see [Radio Boosters and Relay Towers](Radio-Boosters-and-Relay-Towers).
 

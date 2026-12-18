@@ -80,6 +80,8 @@ Use frequencies in the station's band at **0.1 MHz** resolution. Clear an entire
 
 ### Import Radio Net Plan entries
 
+See [Radio Net Plans and Presets](Radio-Net-Plans-and-Presets) for module setup, audience behavior and scripting examples.
+
 Save your **Radio Net Plan** module attributes first, then open the station's programming editor. It automatically appends compatible entries from saved Net Plan modules in Eden: SR entries for SR stations and LR entries for LR stations. No synchronization line is needed for this import.
 
 Exact duplicate rows are suppressed. Existing local rows and monitor/default selections remain. Imported rows retain PRI/ADD protection codes, shown in their tooltips. A single-frequency Net Plan entry supplies the same frequency/code to both slots. Manually created editor rows and fallback frequencies are unencrypted.
