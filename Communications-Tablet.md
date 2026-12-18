@@ -204,13 +204,13 @@ Everyone with a logged-in tablet can browse published operations for their side.
 1. Open **Published operations** and select an operation.
 2. Read its phase descriptions and choose **View phase** or **Add phase to BFT**.
 3. Use **Add all phases** to show the full plan, or **Follow commander phase** to follow the commander's selection.
-4. **Auto from here** advances your own overlay after entering and then leaving the selected phase alive. It does not advance the commander's phase for everyone.
+4. **Auto from here** follows the phase area you occupy, including backward travel. Overlaps retain the current phase; outside all areas retains the last phase. Death/respawn does not advance it. This changes your overlay, not the commander's phase for everyone.
 
 Battlefield Commanders can create or edit private plans using **Full-map planner / Load file**. Build the plan with markers and drawings, define and name polygon phase areas, then save and publish deliberately. Private changes do not update the live operation until publication.
 
 The full-map planner supports **Save Draft**, **Save As / Export**, loading private drafts, and explicit publication. Portable `.flop` files live in **Op Boards** beside the Fieldlink DLL and can be shared with another mission maker on the same terrain. They are separate from saved tablet setups. Editing a published operation creates a private copy until **Publish Changes**.
 
-Marker rotation defaults to **Ctrl + drag** and Op Board marker resizing to **Alt + drag**, with rebindable controls under Fieldlink / Tablet and on-screen alternatives. The planner is also available through Eden and Zeus. See the [planner reference](https://github.com/Badger-190/fieldlink/blob/Dev/docs/Systems/Op-Board-Planner.md) for authoring and file details.
+Marker rotation defaults to **Ctrl + drag** and Op Board marker resizing to **Alt + drag**, with rebindable controls under Fieldlink / Tablet and on-screen alternatives. The planner is also available through Eden and Zeus. See [Op Board](Op-Board) for authoring, publication, module attributes and code examples.
 
 ## Command Overview
 

@@ -15,6 +15,7 @@
 - [Placed Radios and Handsets](Placed-Radios-and-Handsets)
 - [Radio Net Plans and Presets](Radio-Net-Plans-and-Presets)
 - [OrBat and Squad Management](OrBat-and-Squad-Management)
+- [Op Board](Op-Board)
 - [Configuration and Scripting](Configuration-and-Scripting)
 
 **Project links**
