@@ -1,0 +1,65 @@
+# Welcome to the Fieldlink Wiki
+
+**Fieldlink is an independent Arma 3 communications mod that brings voice, radios, command tools, and electronic warfare into the same battlefield.**
+
+Talk to nearby players, coordinate over short-range and long-range radios, communicate with vehicle crews, and build shared plans through the Fieldlink tablet. Mission makers can add communications infrastructure, jamming, hacking objectives, rescue equipment, and EMP devices to their scenarios.
+
+Fieldlink provides its own native voice transport and audio playback. It does not require TeamSpeak or a TeamSpeak plugin.
+
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3854082067) | [Source code](https://github.com/Badger-190/fieldlink) | [Report an issue](https://github.com/Badger-190/fieldlink/issues) | [Full change history](https://github.com/Badger-190/fieldlink/blob/Dev/docs/Changelog/Full-Change-History.md)
+
+## What does Fieldlink do?
+
+### Voice and radio communications
+
+- **Positional voice:** Voice-activated local speech with adjustable speaking levels, microphone and playback settings, environmental obstruction, and configurable AI hearing.
+- **Short-range and long-range radios:** Separate primary and additional frequencies, push-to-talk controls, protection codes, volume adjustments, ear routing, and speaker playback.
+- **Personal channel programming:** Name and save up to 128 channels per radio family. Monitor selected channels to scan their primary frequencies automatically while your active radio receivers retain priority.
+- **Physical radios and shared handsets:** Place radio stations in the world, configure their channels, listen through their speakers, and use supported handsets.
+- **Radio propagation:** Choose Realism or distance-based Arcade reception. Realism accounts for terrain, structures, woodland, frequency, and antenna surroundings through a gameplay model. Boosters and relay towers provide additional communications infrastructure.
+
+### Vehicle communications and phones
+
+- **Vehicle intercom:** Supported armored vehicles and aircraft have Crew and Passenger networks, headset controls, and a control for speaking to both networks. Ordinary cars use proximity speech inside the cabin.
+- **Infantry phone:** Supported vehicles let an outside player connect to the crew network through a handset.
+- **Fieldlink Phone:** Call other equipped players through an in-game directory and dialer, with incoming-call alerts, missed calls, and configurable ringtone or vibration settings.
+
+### Command, coordination, and planning
+
+The **Fieldlink Communications Tablet** brings together friendly-force tracking, shared map markers, messages, an intel library, helmet cameras, and squad and formation management. Available information and tools depend on your side, role, and assignments.
+
+The **OrBat** tools organize companies, platoons, squads, crews, and flights. Mission makers can prepare company rosters from existing Eden groups using the OrBat Manager.
+
+The **Op Board** supports operation plans with map symbols, drawings, and named phases. Its full-map planner is available through Eden, Zeus, and the battlefield commander's tablet. Plans can be saved to portable files and explicitly published to the intended side.
+
+### Electronic warfare and rescue
+
+- **Jamming:** Configurable frequency bands, directional or omnidirectional coverage, and separate Realism and Arcade reception rules.
+- **Signal Tool and hacking:** Detect jammers, track rescue signals, and complete configurable hacking minigames against eligible equipment and mission objectives.
+- **EMP devices:** Mission makers can configure pulses that interrupt supported electronics and vehicle systems, with adjustable resistance, protection, and recovery rules.
+- **Rescue beacons:** Deploy vehicle rescue equipment or carry personal beacons with rescue transmissions and red/infrared SOS strobes.
+
+### Music and customization
+
+Portable speakers and supported vehicle radios play music from a player's local MP3 library. Controls include playlists, shared playback, vehicle aux ownership, and personal volume and mute options.
+
+Addon authors can integrate custom equipment, radio ranges, themes, and supported device interfaces through Fieldlink's configuration and extension points.
+
+## Before you play
+
+- Use **Arma 3 and CBA_A3**, with matching Fieldlink versions on clients and the server.
+- The current native audio components target **Windows**. Fieldlink includes an automatically launched audio helper; details and source are in the [repository README](https://github.com/Badger-190/fieldlink/blob/Dev/README.md).
+- **ACE is optional.** Supported equipment uses ACE interactions when available and provides non-ACE actions where implemented.
+- Server hosts must configure a reachable voice-server address and open the configured UDP ports. Defaults are **9988 for voice** and **9989 for music**.
+- Find settings in **Configure Addons** and rebind controls in **Configure > Controls > Configure Addons**, under the relevant Fieldlink categories.
+
+## Current development status
+
+This overview was checked against **0.1.0.236** on **December 18, 2026**. The project handoff records this version as the published multiplayer checkpoint.
+
+The features above have implementations in the current source. Automated checks and packaging have passed for the checkpoint, but full in-game acceptance across multiple clients, dedicated servers, and players joining an ongoing mission is still in progress. Shared-radio use, intercom separation, EMP recovery, and performance remain among the required group checks.
+
+Saved settings and portable plans do not imply full mission persistence. Custom third-party electronics may need explicit integration, and radio propagation is a gameplay approximation rather than a complete electromagnetic simulation.
+
+For version-specific evidence and outstanding checks, see the [development handoff](https://github.com/Badger-190/fieldlink/blob/Dev/docs/Technical/Development-Handoff.md).
+
