@@ -73,6 +73,8 @@ Recipients do not need their screens open. Delivery targets the eligible online 
 
 ## My Squad, My Crew, and My Flight
 
+See [Armor Crew and Platoon Management](Armor-Crew-and-Platoon-Management) for crew assignment, platoon links, type changes, setup attributes and scripting examples.
+
 See [Flight and Squadron Management](Flight-and-Squadron-Management) for Air organization, templates, setup attributes and scripting examples.
 
 These are read-only views of your current organization.

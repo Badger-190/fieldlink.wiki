@@ -34,6 +34,7 @@ Fieldlink provides its own native voice transport and audio playback. It does no
 - [Attachments and Engineers](Attachments-and-Engineers): attach Mechanized crews, assign Engineer duties, advertise services, and use authorized scripting examples.
 - [Logistics and Resupply](Logistics-and-Resupply): request and deliver ground/air resupply, configure Logistics slots, and use scripting examples.
 - [Flight and Squadron Management](Flight-and-Squadron-Management): organize pilots and flights, manage templates and aircraft labels, and configure Air roles with code examples.
+- [Armor Crew and Platoon Management](Armor-Crew-and-Platoon-Management): assign crews, link platoons, manage types and templates, and configure Armor roles with code examples.
 
 ## What does Fieldlink do?
 

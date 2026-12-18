@@ -24,6 +24,7 @@
 - [Attachments and Engineers](Attachments-and-Engineers)
 - [Logistics and Resupply](Logistics-and-Resupply)
 - [Flight and Squadron Management](Flight-and-Squadron-Management)
+- [Armor Crew and Platoon Management](Armor-Crew-and-Platoon-Management)
 - [Configuration and Scripting](Configuration-and-Scripting)
 
 **Project links**
