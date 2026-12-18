@@ -73,6 +73,8 @@ Recipients do not need their screens open. Delivery targets the eligible online 
 
 ## My Squad, My Crew, and My Flight
 
+See [Flight and Squadron Management](Flight-and-Squadron-Management) for Air organization, templates, setup attributes and scripting examples.
+
 These are read-only views of your current organization.
 
 - **My Squad:** See the actual group leader and members, applied fireteams, and duties. Use the available message or BFT shortcuts for eligible squadmates.
