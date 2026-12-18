@@ -20,6 +20,8 @@ An explicit theme overrides the account-specific tablet appearance while selecte
 
 ### Item-specific layouts
 
+See [Custom Equipment](Custom-Equipment) for complete radio-family and device inheritance examples.
+
 An item's `fieldlink_uiProvider` overrides the global picker. An invalid item binding falls back to the stock screen instead of using an unrelated global provider.
 
 | Device | Provider selection |

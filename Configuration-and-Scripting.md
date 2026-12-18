@@ -31,6 +31,7 @@ Practical examples for mission makers and addon authors, checked against Fieldli
 | Command overview and announcements | [Commander slot setup, announcement sending, synchronization and acknowledgment examples](Command-Overview-and-Announcements#code-examples) |
 | Tablet settings and saved profiles | [Profile validation, save/restore actions, named setups and appearance config examples](Tablet-Settings-and-Saved-Profiles#code-examples) |
 | Custom themes and device layouts | [Theme registration, provider config, item bindings and native/browser interfaces](Custom-Themes-and-Device-Layouts) |
+| Custom equipment | [Radio families, device inheritance, ranges, boosters, beacons and speaker config examples](Custom-Equipment) |
 | Radio Net Plans and presets | [Module attributes, station conversion and personal-channel examples](Radio-Net-Plans-and-Presets#code-examples) |
 | EMP integration | [Player use, Eden/Zeus setup, protection, devices and scripting](EMP) |
 

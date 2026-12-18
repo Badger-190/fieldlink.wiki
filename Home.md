@@ -38,6 +38,7 @@ Fieldlink provides its own native voice transport and audio playback. It does no
 - [Command Overview and Announcements](Command-Overview-and-Announcements): inspect formations, send announcements, track acknowledgments, and configure command roles with code examples.
 - [Tablet Settings and Saved Profiles](Tablet-Settings-and-Saved-Profiles): customize shortcuts, map and audio preferences, save named setups, and understand restoration and storage with code examples.
 - [Custom Themes and Device Layouts](Custom-Themes-and-Device-Layouts): select appearances and layouts, bind custom equipment, and author theme/provider addons with config and code examples.
+- [Custom Equipment](Custom-Equipment): create custom radio families and devices, configure ranges and deployed objects, and preserve equipment identity with code examples.
 
 ## What does Fieldlink do?
 
