@@ -14,6 +14,7 @@ Practical examples for mission makers and addon authors, checked against Fieldli
 | Beacons | [Supply crates, custom vehicle beacon selection and personal beacon families](Rescue-Beacons#mission-maker-and-addon-author-examples) |
 | Music and speakers | [Inventory/classes, custom deployment, local UI and vehicle cabin mappings](Music-Player-and-Speakers#mission-equipment-and-object-examples) |
 | Phone | [Equipment, custom phone/provider config and local call requests](Phone#mission-maker-equipment-setup) |
+| Boosters and relay towers | [Deployment, tower settings, custom config and shutdown/restoration scripts](Radio-Boosters-and-Relay-Towers) |
 | UI customization | [Layouts and appearance examples below](#custom-device-layouts-and-appearance) |
 | EMP integration | [Player use, Eden/Zeus setup, protection, devices and scripting](EMP) |
 

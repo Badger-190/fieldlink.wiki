@@ -89,6 +89,8 @@ The carried-radio programmer now shows **personal channels only**. Older instruc
 
 **Radio Net Plan** remains available to mission makers for fixed and placed radio programming. Those authored records are not automatically prepended to each player's personal list. See the repository's [physical-radio documentation](https://github.com/Badger-190/fieldlink/blob/Dev/docs/Systems/World-Radios.md) for the placed-radio workflow.
 
+For booster placement and relay-network setup, see [Radio Boosters and Relay Towers](Radio-Boosters-and-Relay-Towers).
+
 ## Mission-maker and addon-author examples
 
 ### Give a unit radios and a booster

@@ -20,6 +20,7 @@ Fieldlink provides its own native voice transport and audio playback. It does no
 - [EMP](EMP): activate devices, configure protection and recovery, and integrate mission scripts.
 - [Music Player and Speakers](Music-Player-and-Speakers): set up MP3 playlists, portable and vehicle speakers, personal listening, and custom integrations.
 - [Phone](Phone): make calls, manage ringtones and missed calls, play Snake, and configure custom phones.
+- [Radio Boosters and Relay Towers](Radio-Boosters-and-Relay-Towers): deploy boosters, use tower networks, and configure custom equipment and mission scripts.
 - [Configuration and Scripting](Configuration-and-Scripting): equipment, config attributes, mission setup and supported code examples.
 
 ## What does Fieldlink do?
