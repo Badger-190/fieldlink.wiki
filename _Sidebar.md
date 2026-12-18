@@ -20,6 +20,7 @@
 - [Orders and Support Requests](Orders-and-Support-Requests)
 - [UAVs and Helmet Cameras](UAVs-and-Helmet-Cameras)
 - [Messages and Intel Library](Messages-and-Intel-Library)
+- [Squad Medical and MASCAL Alerts](Squad-Medical-and-MASCAL)
 - [Configuration and Scripting](Configuration-and-Scripting)
 
 **Project links**

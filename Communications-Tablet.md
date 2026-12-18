@@ -171,6 +171,8 @@ No provider in the list may mean no eligible player is logged in or assigned. Ve
 
 ## Squad Medical
 
+See [Squad Medical and MASCAL Alerts](Squad-Medical-and-MASCAL) for display meanings, provider support, casualty counts, settings and code examples.
+
 Squad Medical is available through Medic capability or the server's applicable expanded-access policy. It shows eligible squad patients and read-only condition details.
 
 Select a patient to inspect their status and supported injury readings. Vanilla, ACE, KAT, and ACM adapters expose different information. Missing readings show **N/A**; old readings are marked stale. The tablet does not treat injuries, open a treatment menu, or grant medical abilities.
