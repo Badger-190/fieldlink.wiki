@@ -40,6 +40,15 @@ Fieldlink provides its own native voice transport and audio playback. It does no
 - [Custom Themes and Device Layouts](Custom-Themes-and-Device-Layouts): select appearances and layouts, bind custom equipment, and author theme/provider addons with config and code examples.
 - [Custom Equipment](Custom-Equipment): create custom radio families and devices, configure ranges and deployed objects, and preserve equipment identity with code examples.
 
+## Additional guides
+
+- [Voice and Audio Settings](Voice-and-Audio-Settings): configure microphones, playback, speaking levels and unconscious communication.
+- [Zeus Hearing](Zeus-Hearing): choose camera and selected-unit listening modes and configure curator access.
+- [Radio Propagation and Realism Settings](Radio-Propagation-and-Realism-Settings): tune direct-radio and tower reception with documented settings and examples.
+- [Controls Reference](Controls-Reference): find default bindings, unbound actions and placement controls.
+- [Troubleshooting and Compatibility](Troubleshooting-and-Compatibility): diagnose connection, audio, equipment and tablet problems and collect useful evidence.
+- [Mission-Maker Quick Start](Mission-Maker-Quick-Start): build a six-slot mission with equipment, roles, an OrBat and cooperative checks.
+
 ## What does Fieldlink do?
 
 ### Voice and radio communications

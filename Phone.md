@@ -134,7 +134,7 @@ Package this with a proper PBO prefix and load the addon on all clients and the 
 | `displayName`, `descriptionShort`, `model`, `picture` | Standard item presentation properties |
 | `fl_emp_resistance`, `fl_emp_recovery_type`, `fl_emp_recovery_time` | Optional [EMP protection/recovery attributes](EMP#protection-attributes-and-config) |
 
-Phone items do **not** need the 256 numbered identities used by custom radio families. The resolver checks carried and assigned items and excludes EMP-disabled equipment. A custom item automatically uses a valid bound provider when selected. Missing/invalid explicit providers fall back to stock.
+Phone items do **not** need the numbered identity pools used by custom radio families. The resolver checks carried and assigned items and excludes EMP-disabled equipment. A custom item automatically uses a valid bound provider when selected. Missing/invalid explicit providers fall back to stock.
 
 ### Register a custom phone layout
 

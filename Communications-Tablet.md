@@ -317,7 +317,7 @@ class mytag_tablet: fieldlink_tablet {
 };
 ```
 
-Declare `fieldlink_tablet` as an addon dependency. Register `mytag_console` as a real UI provider, or omit that property to retain the normal layout selection. Tablet items do not need the 256 numbered identities used by radios.
+Declare `fieldlink_tablet` as an addon dependency. Register `mytag_console` as a real UI provider, or omit that property to retain the normal layout selection. Tablet items do not need the numbered identity pools used by radios.
 
 From a **local player script**, after the player carries that item and Fieldlink has initialized:
 

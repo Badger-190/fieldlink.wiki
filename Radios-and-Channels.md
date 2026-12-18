@@ -137,7 +137,7 @@ class mytag_sr: fieldlink_radio_152 {
 };
 ```
 
-Also provide hidden identities `mytag_sr_1` through `mytag_sr_256`, inheriting `mytag_sr`. The prototype alone is not a complete radio family. Copy and rename the complete [example config](https://github.com/Badger-190/fieldlink/blob/86ce4d3/examples/ui_provider/config.cpp) and [numbered identities](https://github.com/Badger-190/fieldlink/blob/86ce4d3/examples/ui_provider/instances.hpp) together. Retain the inherited SR/LR band. A nominal range is not a guaranteed reception distance: coefficients, terrain and boosters still apply.
+Also provide hidden numbered identities starting at `mytag_sr_1`, inheriting `mytag_sr`, with up to 256 per family. Smaller pools are supported; supply enough identities for the intended mission. The prototype alone is not a complete radio family. Copy and rename the complete [example config](https://github.com/Badger-190/fieldlink/blob/86ce4d3/examples/ui_provider/config.cpp) and [numbered identities](https://github.com/Badger-190/fieldlink/blob/86ce4d3/examples/ui_provider/instances.hpp) together. Retain the inherited SR/LR band. A nominal range is not a guaranteed reception distance: coefficients, terrain and boosters still apply.
 
 For a custom booster, inherit `fieldlink_booster_antenna` and set `fieldlink_booster_object` to your deployed CfgVehicles class, derived from `OmniDirectionalAntenna_01_black_F`. The normal deployment/recovery flow preserves the selected custom item. See the complete [item definitions](https://github.com/Badger-190/fieldlink/blob/86ce4d3/examples/ui_provider/equipment_items.hpp) and [object definitions](https://github.com/Badger-190/fieldlink/blob/86ce4d3/examples/ui_provider/equipment_objects.hpp).
 

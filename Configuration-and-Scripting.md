@@ -6,6 +6,12 @@ Practical examples for mission makers and addon authors, checked against Fieldli
 
 | Feature | Examples |
 | --- | --- |
+| Mission walkthrough | [Six playable slots, equipment, Squad Managers, OrBat and cooperative checks](Mission-Maker-Quick-Start) |
+| Voice and audio | [Unconscious policy, AI hearing and local speaking controls](Voice-and-Audio-Settings#configuration-and-code-examples) |
+| Zeus hearing | [Listening policy and curator assignment](Zeus-Hearing#configuration-and-code-examples) |
+| Propagation | [Arcade/Realism settings and equipment ranges](Radio-Propagation-and-Realism-Settings#configuration-examples) |
+| Controls | [Registered defaults and device-open scripts](Controls-Reference#mission-setup-and-code-examples) |
+| Diagnostics | [Opt-in RPT logging and audio tests](Troubleshooting-and-Compatibility#enable-useful-diagnostics) |
 | Server | [Launch options, advertised host/port and CBA settings file](Server-Setup) |
 | Radios | [Equipment, built-in backpack LR, custom radio families and boosters](Radios-and-Channels#mission-maker-and-addon-author-examples) |
 | Vehicle communications | [Eden profile override, vehicle config and exposed seats](Vehicle-Intercom-and-Infantry-Phone#mission-maker-and-addon-author-examples) |
@@ -65,7 +71,7 @@ class CfgPatches {
 
 Combine this with the CfgWeapons and CfgVehicles definitions in the [beacon guide](Rescue-Beacons#custom-personal-beacon-family), and supply a proper PBO prefix/build setup. Declare every real model/base-class addon dependency too. For other features use the relevant dependency: `fieldlink_short_range`, `fieldlink_long_range`, `fieldlink_tablet`, `fieldlink_phone`, `fieldlink_voice`, `fieldlink_jamming`, or `fieldlink_emp`.
 
-Retain inherited capability fields by deriving from supported Fieldlink bases. Radio families need 256 hidden identities; personal beacons need four side-bound variants; tablet/phone/Signal Tool items do not need radio identity families. Copying only a display name or model onto an unrelated item does not implement a Fieldlink device.
+Retain inherited capability fields by deriving from supported Fieldlink bases. Radio families need a numbered hidden-identity pool, up to 256 per family, sized for the mission (see [Custom Equipment](Custom-Equipment)); personal beacons need four side-bound variants; tablet/phone/Signal Tool items do not need radio identity families. Copying only a display name or model onto an unrelated item does not implement a Fieldlink device.
 
 ## Custom device layouts and appearance
 
