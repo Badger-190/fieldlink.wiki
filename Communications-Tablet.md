@@ -189,6 +189,8 @@ Leaders can assign Engineer / Recovery duty to eligible personnel or crews. The 
 
 ## OrBat
 
+See [OrBat and Squad Management](OrBat-and-Squad-Management) for the full player guide, Eden module attributes, role limits and code examples.
+
 OrBat is the side's organizational directory: **Company > Platoon > Squad/Crew/Flight > Members**. Select a formation to drill down; use **Up one level** or **Companies** to navigate back.
 
 All logged-in same-side tablet users can browse. Battlefield Commanders can manage companies and formation assignments. Eligible platoon leaders can edit their own formations within the server's branch and ownership rules. Missions can also preconfigure the hierarchy with Eden's OrBat Manager.
@@ -274,6 +276,8 @@ The camera item is optional. Equipment alone does not grant command permissions,
 6. Choose **Use assignments**, confirm the module attributes, save, and start a new mission to apply the configuration.
 
 OrBat describes formations; Squad Manager provisions slots and squad presets. Assigning an HQ group alone does not grant a command role. Give the required tablet equipment and verify the intended role/app access in the mission. Keep generated group/unit variable names intact.
+
+Current carried-radio programmers show personal channels only. Squad Manager still registers scoped preset records, but those records do not appear as personal channels or automatically retune radios. See [OrBat and Squad Management](OrBat-and-Squad-Management#squad-radio-preset-limitation) for this limitation and the complete setup guide.
 
 ### Custom tablet items and opening a specific item
 
