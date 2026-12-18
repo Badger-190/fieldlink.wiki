@@ -27,6 +27,7 @@ Fieldlink provides its own native voice transport and audio playback. It does no
 - [OrBat and Squad Management](OrBat-and-Squad-Management): organize companies and squads, assign mission roles and duties, and configure Eden plans with scripting examples.
 - [Op Board](Op-Board): draw phased operation plans, share portable files, publish to a side, and use module attributes and code examples.
 - [BFT and Map Markers](BFT-and-Map-Markers): track friendlies, create and share markers, draw annotations, and configure visibility with code examples.
+- [Orders and Support Requests](Orders-and-Support-Requests): issue player orders, coordinate human support providers, configure duties and settings, and use SQF examples.
 
 ## What does Fieldlink do?
 

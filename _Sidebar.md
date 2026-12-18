@@ -17,6 +17,7 @@
 - [OrBat and Squad Management](OrBat-and-Squad-Management)
 - [Op Board](Op-Board)
 - [BFT and Map Markers](BFT-and-Map-Markers)
+- [Orders and Support Requests](Orders-and-Support-Requests)
 - [Configuration and Scripting](Configuration-and-Scripting)
 
 **Project links**

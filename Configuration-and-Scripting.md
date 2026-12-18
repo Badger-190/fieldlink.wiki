@@ -20,6 +20,7 @@ Practical examples for mission makers and addon authors, checked against Fieldli
 | OrBat and squad management | [Company and slot attributes, role settings and Eden scripting](OrBat-and-Squad-Management#code-examples) |
 | Op Board | [Private module drafts, plan validation, file export and opening examples](Op-Board#code-examples) |
 | BFT and map markers | [Tracking settings, vehicle labels, marker requests, drawing validation and grids](BFT-and-Map-Markers#code-examples) |
+| Orders and support requests | [Duty setup, support settings, order validation and transport requests](Orders-and-Support-Requests#code-examples) |
 | Radio Net Plans and presets | [Module attributes, station conversion and personal-channel examples](Radio-Net-Plans-and-Presets#code-examples) |
 | EMP integration | [Player use, Eden/Zeus setup, protection, devices and scripting](EMP) |
 

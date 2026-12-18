@@ -124,6 +124,8 @@ Order responses belong in **Orders**, and support responses belong in **Support*
 
 ## Orders
 
+See [Orders and Support Requests](Orders-and-Support-Requests) for full workflows, exact permissions, settings and code examples.
+
 All tablet roles can open Orders to read orders they are entitled to see. Issuing orders requires the appropriate authority: Infantry squad leadership, Infantry platoon leadership, Battlefield Commander, or the applicable expanded squad-management permission.
 
 To issue an order:
@@ -138,6 +140,8 @@ Recipients use **Acknowledge**, **Unable**, or **Complete**. The sender can insp
 Completing an order removes its live target/route for that recipient. **Replay Order** and **Debrief** display permitted history without changing its status. Order history is mission-scoped, including reconnect recovery, rather than part of a saved personal setup.
 
 ## Support, JTAC, and Forward Observer
+
+See [Orders and Support Requests](Orders-and-Support-Requests#request-support) for detailed forms, provider eligibility, queue handling and mission setup.
 
 Support coordinates requests with **human providers**. It does not spawn air strikes, create supplies, or automatically aim and fire artillery.
 
