@@ -91,6 +91,8 @@ The carried-radio programmer now shows **personal channels only**. Older instruc
 
 For booster placement and relay-network setup, see [Radio Boosters and Relay Towers](Radio-Boosters-and-Relay-Towers).
 
+For fixed stations and borrowed physical sets, see [Placed Radios and Handsets](Placed-Radios-and-Handsets).
+
 ## Mission-maker and addon-author examples
 
 ### Give a unit radios and a booster

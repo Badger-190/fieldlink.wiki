@@ -21,6 +21,7 @@ Fieldlink provides its own native voice transport and audio playback. It does no
 - [Music Player and Speakers](Music-Player-and-Speakers): set up MP3 playlists, portable and vehicle speakers, personal listening, and custom integrations.
 - [Phone](Phone): make calls, manage ringtones and missed calls, play Snake, and configure custom phones.
 - [Radio Boosters and Relay Towers](Radio-Boosters-and-Relay-Towers): deploy boosters, use tower networks, and configure custom equipment and mission scripts.
+- [Placed Radios and Handsets](Placed-Radios-and-Handsets): operate physical radios, borrow handsets, and program fixed stations.
 - [Configuration and Scripting](Configuration-and-Scripting): equipment, config attributes, mission setup and supported code examples.
 
 ## What does Fieldlink do?

@@ -15,6 +15,7 @@ Practical examples for mission makers and addon authors, checked against Fieldli
 | Music and speakers | [Inventory/classes, custom deployment, local UI and vehicle cabin mappings](Music-Player-and-Speakers#mission-equipment-and-object-examples) |
 | Phone | [Equipment, custom phone/provider config and local call requests](Phone#mission-maker-equipment-setup) |
 | Boosters and relay towers | [Deployment, tower settings, custom config and shutdown/restoration scripts](Radio-Boosters-and-Relay-Towers) |
+| Placed radios and handsets | [Fixed plans, station config, spawning and handset requests](Placed-Radios-and-Handsets#mission-scripting-examples) |
 | UI customization | [Layouts and appearance examples below](#custom-device-layouts-and-appearance) |
 | EMP integration | [Player use, Eden/Zeus setup, protection, devices and scripting](EMP) |
 
