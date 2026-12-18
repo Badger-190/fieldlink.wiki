@@ -142,6 +142,8 @@ Unlocks are retained for the current mission, including eligible late joiners, a
 
 ## Rescue Beacons app
 
+For deployment, recovery, and side-identity rules, see [Rescue Beacons](Rescue-Beacons).
+
 Open **Rescue Beacons** to view eligible active rescue signals. Select a beacon on the interactive map to follow its arrow, bearing, and distance. Reopen a pinned tool to change selection or navigate the map.
 
 Visibility depends on the mission's side/alliance and detection-range settings. The defaults are whole-map detection and own-side/allied visibility, configured under **Fieldlink Radios > Rescue Beacons**. This app tracks deployed signals; it does not deploy a beacon by itself.

@@ -7,6 +7,7 @@
 - [Vehicle Intercom and Infantry Phone](Vehicle-Intercom-and-Infantry-Phone)
 - [Communications Tablet](Communications-Tablet)
 - [Signal Tool, Jamming and Hacking](Signal-Tool-Jamming-and-Hacking)
+- [Rescue Beacons](Rescue-Beacons)
 
 **Project links**
 

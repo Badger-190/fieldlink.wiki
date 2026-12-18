@@ -16,6 +16,7 @@ Fieldlink provides its own native voice transport and audio playback. It does no
 - [Vehicle Intercom and Infantry Phone](Vehicle-Intercom-and-Infantry-Phone): use Crew/Passenger networks and the external armored-vehicle handset.
 - [Communications Tablet](Communications-Tablet): learn the apps, roles, planning tools, and saved setups.
 - [Signal Tool, Jamming and Hacking](Signal-Tool-Jamming-and-Hacking): locate jammer signals, operate jammers, and complete hacking objectives.
+- [Rescue Beacons](Rescue-Beacons): deploy, track, and recover vehicle and personal beacons.
 
 ## What does Fieldlink do?
 
