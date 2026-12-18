@@ -52,6 +52,8 @@ The transmit indicator reports local state. **READY** or **TRANSMITTING** does n
 
 ## If you host the mission
 
+For installation, persistent configuration, and verification steps, see [Server Setup](Server-Setup).
+
 In **Configure Addons > Fieldlink Client and Server > Server**, configure:
 
 - **Voice server address:** A hostname or IPv4 address reachable by joining players. Enter only the address, without `https://` or a port. The default `127.0.0.1` is loopback and is not a usable advertised address for remote players.

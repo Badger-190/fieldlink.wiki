@@ -11,6 +11,7 @@ Fieldlink provides its own native voice transport and audio playback. It does no
 ## Start here
 
 - [Getting Started](Getting-Started): install Fieldlink, configure audio, and make your first radio call.
+- [Server Setup](Server-Setup): install the server package, configure networking, and verify player connections.
 - [Radios and Channels](Radios-and-Channels): tune radios, program channels, monitor traffic, and save settings.
 
 ## What does Fieldlink do?

@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Getting Started](Getting-Started)
+- [Server Setup](Server-Setup)
 - [Radios and Channels](Radios-and-Channels)
 
 **Project links**
