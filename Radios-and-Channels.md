@@ -89,6 +89,56 @@ The carried-radio programmer now shows **personal channels only**. Older instruc
 
 **Radio Net Plan** remains available to mission makers for fixed and placed radio programming. Those authored records are not automatically prepended to each player's personal list. See the repository's [physical-radio documentation](https://github.com/Badger-190/fieldlink/blob/Dev/docs/Systems/World-Radios.md) for the placed-radio workflow.
 
+## Mission-maker and addon-author examples
+
+### Give a unit radios and a booster
+
+In the Eden unit's **Init** field, with enough inventory space:
+
+```sqf
+if (local this) then {
+    this linkItem "fieldlink_radio_152";
+    this addItem "fieldlink_radio_lr";
+    this addItem "fieldlink_booster_antenna";
+};
+```
+
+`linkItem` equips the SR in the radio slot and replaces the radio already assigned there. `addItem` carries the LR and booster in inventory. These are initial equipment examples; apply your mission's respawn loadout separately. Use the normal booster deployment action to activate its 50 metre coverage. Merely placing the antenna model does not register a working booster.
+
+### Enable a backpack's built-in LR
+
+Name an Eden unit `rto_1`, give it a backpack, then run this in **initServer.sqf** after that backpack exists:
+
+```sqf
+private _bag = unitBackpack rto_1;
+if (!isNull _bag) then {
+    [_bag, true, 12000] call fieldlink_fnc_long_range_enableBackpack;
+};
+```
+
+The arguments are backpack **object**, enabled boolean, and nominal range in metres. This server-only function returns false for a missing/non-backpack object or a range outside 500 to 50000 metres. It changes neither capacity nor cargo. To disable that same backpack's built-in radio, call `[_bag, false, 12000] call fieldlink_fnc_long_range_enableBackpack;` while `_bag` is in scope. A replacement backpack is a new object and needs its own setup.
+
+### Custom radio and booster configs
+
+A custom SR inherits `fieldlink_radio_152`; a custom LR inherits `fieldlink_radio_lr`. This is a **CfgWeapons fragment**, not a complete addon:
+
+```cpp
+class fieldlink_radio_152;
+class mytag_sr: fieldlink_radio_152 {
+    displayName = "My SR Radio";
+    fieldlink_radios_family = "mytag_sr";
+    fieldlink_radios_range = 2100;
+    baseWeapon = "mytag_sr";
+    ace_arsenal_uniqueBase = "mytag_sr";
+};
+```
+
+Also provide hidden identities `mytag_sr_1` through `mytag_sr_256`, inheriting `mytag_sr`. The prototype alone is not a complete radio family. Copy and rename the complete [example config](https://github.com/Badger-190/fieldlink/blob/86ce4d3/examples/ui_provider/config.cpp) and [numbered identities](https://github.com/Badger-190/fieldlink/blob/86ce4d3/examples/ui_provider/instances.hpp) together. Retain the inherited SR/LR band. A nominal range is not a guaranteed reception distance: coefficients, terrain and boosters still apply.
+
+For a custom booster, inherit `fieldlink_booster_antenna` and set `fieldlink_booster_object` to your deployed CfgVehicles class, derived from `OmniDirectionalAntenna_01_black_F`. The normal deployment/recovery flow preserves the selected custom item. See the complete [item definitions](https://github.com/Badger-190/fieldlink/blob/86ce4d3/examples/ui_provider/equipment_items.hpp) and [object definitions](https://github.com/Badger-190/fieldlink/blob/86ce4d3/examples/ui_provider/equipment_objects.hpp).
+
+For squad-specific PRI/ADD presets, use the [Squad Manager setup](Communications-Tablet#mission-maker-and-addon-author-examples). For packaging, dependencies and custom layouts, see [Configuration and Scripting](Configuration-and-Scripting).
+
 ## Version and verification
 
 Checked against build **0.1.0.236**, December 18, 2026. Current code and automated checks support the behavior described here. UI scaling, rapid monitoring changes, saved-state restoration, delayed retunes, simultaneous reception, and dedicated-server/join-in-progress behavior still require in-game acceptance.

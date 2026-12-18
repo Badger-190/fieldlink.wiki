@@ -249,6 +249,54 @@ Files use Fieldlink's encrypted **saves** folder beside the DLL and are tied to 
 
 **Does closing the tablet save everything?** No. Use the relevant Save/Apply/Send/Publish action. Last-app reopening does not guarantee preservation of unfinished drafts.
 
+## Mission-maker and addon-author examples
+
+### Equip a tablet and camera
+
+Place this in an Eden unit's **Init** field, with enough free inventory space:
+
+```sqf
+if (local this) then {
+    this addItem "fieldlink_tablet";
+    this addItem "fieldlink_helmetCamera";
+};
+```
+
+The camera item is optional. Equipment alone does not grant command permissions, create a UAV crew, or bypass app role checks. This is initial equipment, not a respawn-loadout system.
+
+### Example company and squad setup
+
+1. Create your grouped playable units, for example a platoon HQ group and two infantry squads.
+2. Place **Systems > Fieldlink > OrBat Manager**, one per company. Open **Edit Company Roster**, choose the receiving side, create an Infantry platoon, and select the existing HQ and squad groups. Each group can appear only once.
+3. Click **Use roster**, accept the module attributes, and save. OrBat needs no synchronization lines. The editor saves group variable names, so recheck selections after renaming groups or copying compositions.
+4. Place a **Squad Manager** for a squad. Synchronize it to that squad's leader, or select its group inside the assignment editor. Optionally synchronize its matching OrBat Manager; branch and side must agree.
+5. Configure slot labels, tablet roles, fireteam colors, medic/RTO/fireteam-leader flags, and artillery/logistics duties. Add squad frequency presets, for example PRI `45.0` and ADD `46.0`, with optional four-digit codes. Both frequencies must fit the same supported radio band.
+6. Choose **Use assignments**, confirm the module attributes, save, and start a new mission to apply the configuration.
+
+OrBat describes formations; Squad Manager provisions slots and squad presets. Assigning an HQ group alone does not grant a command role. Give the required tablet equipment and verify the intended role/app access in the mission. Keep generated group/unit variable names intact.
+
+### Custom tablet items and opening a specific item
+
+This fragment belongs inside **CfgWeapons** in your separate addon:
+
+```cpp
+class fieldlink_tablet;
+class mytag_tablet: fieldlink_tablet {
+    displayName = "My Communications Tablet";
+    fieldlink_uiProvider = "mytag_console";
+};
+```
+
+Declare `fieldlink_tablet` as an addon dependency. Register `mytag_console` as a real UI provider, or omit that property to retain the normal layout selection. Tablet items do not need the 256 numbered identities used by radios.
+
+From a **local player script**, after the player carries that item and Fieldlink has initialized:
+
+```sqf
+["mytag_tablet"] call fieldlink_fnc_tablet_open;
+```
+
+This selects the carried device; it does not grant it or bypass permissions. The equivalent handheld phone call is `["fieldlink_phone"] call fieldlink_fnc_phone_open;` when carried. Use the regular configurable controls for normal play. See [Configuration and Scripting](Configuration-and-Scripting) for complete provider/theme examples and packaging.
+
 ## Version and verification
 
 Checked against **0.1.0.236**, December 18, 2026. This guide was verified against the active app list, role/access code, and current implementation notes. No Arma session was run for this documentation update. Embedded UI behavior, multiplayer permissions, camera/UAV operation, medical adapters, saved-state restoration, and dedicated/JIP workflows retain outstanding runtime checks.

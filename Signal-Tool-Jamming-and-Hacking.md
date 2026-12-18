@@ -199,6 +199,74 @@ Zeus can instead use **Attach Communication Intel** on an eligible editable obje
 
 For investigation, enable **Fieldlink Debug > Logging > Enable RPT Debug** on the relevant server/client. It defaults off. Report the build, target classname, mission modules, settings, and steps needed to reproduce the issue.
 
+## Configuration and scripting examples
+
+### Give a Signal Tool
+
+Eden **unit Init**, with inventory space available:
+
+```sqf
+if (local this) then {
+    this addItem "fieldlink_signal_detector";
+};
+```
+
+A local player script can open the carried device with `["fieldlink_signal_detector"] call fieldlink_fnc_jamming_open;`. This opens the tool, not a privileged jammer-control session. A custom item should inherit `fieldlink_signal_detector`; optional `fieldlink_uiProvider` binding works as described in [Configuration and Scripting](Configuration-and-Scripting).
+
+### Example mission jammer
+
+Place a Fieldlink Jammer and synchronize **Configure Jammer** to it. For a west-controlled omnidirectional jammer, choose **Friendly access: West**, **Omnidirectional**, a **2 km** range, and a **30 to 512 MHz** band. Enable **Automatic activation** to start it automatically. If you also synchronize an activation trigger, it starts when a linked trigger is active and stops when none is active. Friendly access controls who can operate the jammer; it does not protect friendly radios from its interference.
+
+For custom CfgVehicles equipment, inherit `fieldlink_jammer`. If replacing its stock model with one without terminal animations, add `fieldlink_jamming_terminalAnimation = 0;` inside the custom class. This skips stock terminal animation handling; it does not disable jamming. Declare `fieldlink_jamming` and the model's actual addon dependencies. Use the module attributes to configure range, band, bearing and access.
+
+### Observe hacking from mission code
+
+Name a jammer `jammer_1`. An ordinary trigger condition can detect whether it has ever had a failed attempt:
+
+```sqf
+(jammer_1 getVariable ["fieldlink_hacking_failureCount", 0]) > 0
+```
+
+Available replicated counters are `fieldlink_hacking_successCount`, `fieldlink_hacking_failureCount`, `fieldlink_hacking_cancelCount`, `fieldlink_hacking_disabledCount`, and `fieldlink_hacking_restoredCount`. A `> 0` check remains true after the first event; compare against a saved counter or use the Hacking Event module for repeatable objectives.
+
+For server-side integration, register once in **initServer.sqf**:
+
+```sqf
+["fieldlink_hacking_event", {
+    params ["_target", "_event", "_player", "_side", "_reason"];
+    // Put your mission's objective integration here.
+    // _player may be objNull for timer, Zeus or scripted events.
+}] call CBA_fnc_addEventHandler;
+```
+
+The event is server-local. Route any client-only UI work through your mission's normal client interface; do not assume a player exists on the dedicated server. Reward logic should check the target/event and prevent duplicate rewards.
+
+### Script a tower shutdown or restoration
+
+Name a **Hackable Relay Tower** module `towerModule_1` and let it initialize near an eligible tower. Run these alternatives on the **server**, for example from a server-only trigger, after registration:
+
+```sqf
+// Disable for ten minutes.
+[towerModule_1, true, false, 600] call fieldlink_fnc_jamming_towerSet;
+
+// Alternative: disable without timed recovery or player restoration.
+[towerModule_1, true, true, 0] call fieldlink_fnc_jamming_towerSet;
+
+// Alternative: restore and cancel the previous recovery deadline.
+[towerModule_1, false] call fieldlink_fnc_jamming_towerSet;
+```
+
+Run the required alternative, not all three sequentially. The first argument can also be a registered tower or its access anchor. The optional fifth argument is the responsible player and the sixth is a reason label. With no responsible player, a scripted shutdown has no opposing player side and cannot be restored through player hacking. State-transition events are emitted only when the state changes.
+
+A trigger can query the bound tower's current state:
+
+```sqf
+(towerModule_1 getVariable ["fieldlink_hacking_target", objNull])
+    getVariable ["fieldlink_hacking_disabled", false]
+```
+
+These examples use the supported observation and tower-control interfaces. Player hack requests still go through Fieldlink's normal interaction and server checks.
+
 ## Version and verification
 
 Checked against **0.1.0.236**, December 18, 2026. This page was verified against current tool screens, action handlers, permissions, detector scans, hacking outcomes, and module configuration. No in-game test was run for this documentation update. Dedicated/JIP behavior, terrain-dependent interference, puzzle timing, transport, event outputs, and dense-mission performance retain runtime checks.

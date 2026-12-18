@@ -138,6 +138,42 @@ Radio jamming and intercom are separate systems. EMP can disable a vehicle's int
 
 For diagnosis, enable **Fieldlink Debug > Logging > Enable RPT Debug** on the relevant machines. It defaults off. Record the vehicle classname, Fieldlink version, seat, ACE/non-ACE interaction path, and reproduction steps. Server diagnostics include intercom state changes and infantry-phone hull/rope creation failures.
 
+## Mission-maker and addon-author examples
+
+### Override a vehicle's communication profile
+
+Fieldlink normally detects the vehicle type. For a custom vehicle that is classified incorrectly, put this in the **vehicle's Eden Init field**:
+
+```sqf
+if (isServer) then {
+    this setVariable ["fieldlink_voice_vehicleMode", 2, true];
+};
+```
+
+This sets the armored profile and broadcasts the override. Use the value appropriate to the vehicle:
+
+| Value | Profile | Communication behavior |
+| --- | --- | --- |
+| 0 | Open | No armored/aircraft intercom |
+| 1 | Ordinary car cabin | Ordinary cabin acoustics, no armored/aircraft intercom |
+| 2 | Armored cabin | Intercom; external infantry phone on LandVehicle objects |
+| 3 | Aircraft cabin | Intercom |
+| 4 | Open aircraft | Intercom with exposed acoustics |
+
+This changes the **acoustic profile as well as communication availability**. It is not a standalone phone toggle. It does not change the vehicle's inheritance or add a physical handset model. Normal access, distance and seat rules still apply.
+
+### Set the default in an addon
+
+Inside your actual vehicle's **CfgVehicles class**, use:
+
+```cpp
+fieldlink_voice_vehicleMode = 2;
+```
+
+Declare `fieldlink_voice` in that addon's `requiredAddons[]` along with its real vehicle dependencies. A valid object-variable override takes precedence over the config value. Without an explicit profile, `fieldlink_voice_openAircraft = 1;` selects the open-aircraft detection path. For an exposed turret seat in an ordinary car profile, `fieldlink_voice_openSeat = 1;` belongs in the relevant turret config class. These exposure properties affect acoustics, not new communication networks.
+
+No inventory item or extra module is needed for the vehicle's built-in intercom/infantry phone. Do not substitute the handheld `fieldlink_phone`, which is a separate device. See the [profile resolver](https://github.com/Badger-190/fieldlink/blob/86ce4d3/addons/voice/functions/fnc_vehicleProfile.sqf) and [integration conventions](Configuration-and-Scripting).
+
 ## Version and verification
 
 Checked against **0.1.0.236**, December 18, 2026. Current controls, profile rules, server eligibility, and cleanup paths were inspected. No Arma session was run for this documentation update. Dedicated/JIP behavior, modded seat classifications, ACE action placement, audible network separation, and cable appearance/locality still require runtime acceptance.

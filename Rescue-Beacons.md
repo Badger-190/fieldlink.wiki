@@ -150,6 +150,90 @@ Signal Tool records refresh periodically and stale records disappear. A brief up
 
 For diagnostics, enable **Fieldlink Debug > Logging > Enable RPT Debug** on the relevant machines. It defaults off. Report the beacon type, vehicle/item classname, build, ACE/non-ACE path, side settings, and reproduction steps.
 
+## Mission-maker and addon-author examples
+
+### Issue personal beacons and search equipment
+
+Use this in an Eden **unit Init** field, with sufficient inventory space:
+
+```sqf
+if (local this) then {
+    this addItem "fieldlink_personal_green";
+    this addItem "fieldlink_signal_detector";
+};
+```
+
+Use `fieldlink_personal_grey` for the grey model. Give the public prototype item; normal server handling binds it to the first owner's side. Do not give another side's hidden bound variant as ordinary fresh equipment.
+
+For a shared supply crate, put this in the **crate Init** field:
+
+```sqf
+if (isServer) then {
+    this addItemCargoGlobal ["fieldlink_personal_green", 12];
+    this addItemCargoGlobal ["fieldlink_personal_grey", 12];
+    this addItemCargoGlobal ["fieldlink_signal_detector", 2];
+};
+```
+
+These initialize equipment; they do not configure respawn loadouts or automatic supply replenishment.
+
+### Vehicle beacon setup and custom classes
+
+Eligible living LandVehicle, Air and Ship objects with `maximumLoad > 0` receive their stored beacon automatically. There is no stock `fieldlink_beacon_item` inventory item to add with `addItem`.
+
+A custom deployed vehicle beacon derives from `fieldlink_rescue_beacon` in **CfgVehicles**:
+
+```cpp
+class fieldlink_rescue_beacon;
+class mytag_rescue_beacon: fieldlink_rescue_beacon {
+    displayName = "My Vehicle Rescue Beacon";
+};
+```
+
+Inside your **actual custom vehicle class**, select it with:
+
+```cpp
+fieldlink_beacon_class = "mytag_rescue_beacon";
+```
+
+Declare `fieldlink_beacon` and your vehicle's real addon dependencies. The class property is read when the vehicle is first supplied; it is not a live inventory command. Retain the beacon's deployment animation source when replacing its model. Normal return/storage preserves the actual custom beacon class. An invalid configured class falls back to the stock beacon.
+
+### Custom personal beacon family
+
+This fragment belongs inside **CfgWeapons**:
+
+```cpp
+class fieldlink_personal_green;
+class mytag_personal: fieldlink_personal_green {
+    displayName = "My Personal Beacon";
+    baseWeapon = "mytag_personal";
+    ace_arsenal_uniqueBase = "mytag_personal";
+    fieldlink_personal_side = -1;
+    fieldlink_personal_object = "mytag_personal_deployed";
+    fieldlink_personal_variants[] = {
+        "mytag_personal_0", "mytag_personal_1",
+        "mytag_personal_2", "mytag_personal_3"
+    };
+};
+class mytag_personal_0: mytag_personal {scope=1; scopeArsenal=0; fieldlink_personal_side=0;};
+class mytag_personal_1: mytag_personal {scope=1; scopeArsenal=0; fieldlink_personal_side=1;};
+class mytag_personal_2: mytag_personal {scope=1; scopeArsenal=0; fieldlink_personal_side=2;};
+class mytag_personal_3: mytag_personal {scope=1; scopeArsenal=0; fieldlink_personal_side=3;};
+```
+
+Add the deployed object inside **CfgVehicles**:
+
+```cpp
+class fieldlink_personal_beacon;
+class mytag_personal_deployed: fieldlink_personal_beacon {
+    displayName = "My Deployed Personal Beacon";
+};
+```
+
+The four indices are West, East, Independent and Civilian. Keep all four variants in your own family; simply inheriting the stock variant array is not a complete custom family. `fieldlink_personal_texture` optionally overrides texture selection 0; an empty string preserves the deployed object's configured texture. The examples above retain stock artwork.
+
+Use the complete [equipment item example](https://github.com/Badger-190/fieldlink/blob/86ce4d3/examples/ui_provider/equipment_items.hpp) and [deployed object example](https://github.com/Badger-190/fieldlink/blob/86ce4d3/examples/ui_provider/equipment_objects.hpp) as a starting point. See [Configuration and Scripting](Configuration-and-Scripting) for addon packaging and dependency rules. Normal interactions handle placement, activation, recovery and side ownership; these config examples do not bypass them.
+
 ## Version and verification
 
 Checked against **0.1.0.236**, December 18, 2026. Current actions, timers, placement, side identity, lifecycle, and detection rules were inspected. No Arma session was run for this documentation update. Dedicated/JIP interactions, concurrent pickup, inventory transfers, belt alignment, red/IR visibility, and EMP recovery still require runtime acceptance. Deployed objects are not given cross-mission persistence by this system.
