@@ -4,6 +4,7 @@
 - [Getting Started](Getting-Started)
 - [Server Setup](Server-Setup)
 - [Radios and Channels](Radios-and-Channels)
+- [Vehicle Intercom and Infantry Phone](Vehicle-Intercom-and-Infantry-Phone)
 - [Communications Tablet](Communications-Tablet)
 
 **Project links**

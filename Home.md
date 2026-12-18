@@ -13,6 +13,7 @@ Fieldlink provides its own native voice transport and audio playback. It does no
 - [Getting Started](Getting-Started): install Fieldlink, configure audio, and make your first radio call.
 - [Server Setup](Server-Setup): install the server package, configure networking, and verify player connections.
 - [Radios and Channels](Radios-and-Channels): tune radios, program channels, monitor traffic, and save settings.
+- [Vehicle Intercom and Infantry Phone](Vehicle-Intercom-and-Infantry-Phone): use Crew/Passenger networks and the external armored-vehicle handset.
 - [Communications Tablet](Communications-Tablet): learn the apps, roles, planning tools, and saved setups.
 
 ## What does Fieldlink do?
