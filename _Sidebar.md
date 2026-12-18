@@ -10,6 +10,7 @@
 - [Rescue Beacons](Rescue-Beacons)
 - [EMP](EMP)
 - [Music Player and Speakers](Music-Player-and-Speakers)
+- [Phone](Phone)
 - [Configuration and Scripting](Configuration-and-Scripting)
 
 **Project links**
