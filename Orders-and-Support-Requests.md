@@ -36,6 +36,8 @@ History belongs to the running mission and supports reconnect recovery. It is no
 
 ## Request support
 
+See [Logistics and Resupply](Logistics-and-Resupply) for delivery workflows, Logistics assignments, config attributes and resupply code examples.
+
 Open **Support**, **JTAC**, or **Forward Observer** as offered by your current assignment. The available request types and providers come from server-checked permissions.
 
 | Requester capability | Requests |

@@ -32,6 +32,7 @@ Fieldlink provides its own native voice transport and audio playback. It does no
 - [Messages and Intel Library](Messages-and-Intel-Library): send text and position snapshots, recover and read intel, and configure mission records and recordings with code examples.
 - [Squad Medical and MASCAL Alerts](Squad-Medical-and-MASCAL): read patient information, send casualty alerts, and configure medic access with code examples.
 - [Attachments and Engineers](Attachments-and-Engineers): attach Mechanized crews, assign Engineer duties, advertise services, and use authorized scripting examples.
+- [Logistics and Resupply](Logistics-and-Resupply): request and deliver ground/air resupply, configure Logistics slots, and use scripting examples.
 
 ## What does Fieldlink do?
 

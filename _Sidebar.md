@@ -22,6 +22,7 @@
 - [Messages and Intel Library](Messages-and-Intel-Library)
 - [Squad Medical and MASCAL Alerts](Squad-Medical-and-MASCAL)
 - [Attachments and Engineers](Attachments-and-Engineers)
+- [Logistics and Resupply](Logistics-and-Resupply)
 - [Configuration and Scripting](Configuration-and-Scripting)
 
 **Project links**
