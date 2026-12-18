@@ -28,6 +28,7 @@ Practical examples for mission makers and addon authors, checked against Fieldli
 | Logistics and resupply | [Logistics slot configuration and ground/air delivery request examples](Logistics-and-Resupply#code-examples) |
 | Flight and squadron management | [Air role slots, aircraft type and live flight/squadron assignment examples](Flight-and-Squadron-Management#code-examples) |
 | Armor crew and platoon management | [Armor role slots, crew/platoon application and crew-type request examples](Armor-Crew-and-Platoon-Management#code-examples) |
+| Command overview and announcements | [Commander slot setup, announcement sending, synchronization and acknowledgment examples](Command-Overview-and-Announcements#code-examples) |
 | Radio Net Plans and presets | [Module attributes, station conversion and personal-channel examples](Radio-Net-Plans-and-Presets#code-examples) |
 | EMP integration | [Player use, Eden/Zeus setup, protection, devices and scripting](EMP) |
 

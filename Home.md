@@ -35,6 +35,7 @@ Fieldlink provides its own native voice transport and audio playback. It does no
 - [Logistics and Resupply](Logistics-and-Resupply): request and deliver ground/air resupply, configure Logistics slots, and use scripting examples.
 - [Flight and Squadron Management](Flight-and-Squadron-Management): organize pilots and flights, manage templates and aircraft labels, and configure Air roles with code examples.
 - [Armor Crew and Platoon Management](Armor-Crew-and-Platoon-Management): assign crews, link platoons, manage types and templates, and configure Armor roles with code examples.
+- [Command Overview and Announcements](Command-Overview-and-Announcements): inspect formations, send announcements, track acknowledgments, and configure command roles with code examples.
 
 ## What does Fieldlink do?
 

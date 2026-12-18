@@ -25,6 +25,7 @@
 - [Logistics and Resupply](Logistics-and-Resupply)
 - [Flight and Squadron Management](Flight-and-Squadron-Management)
 - [Armor Crew and Platoon Management](Armor-Crew-and-Platoon-Management)
+- [Command Overview and Announcements](Command-Overview-and-Announcements)
 - [Configuration and Scripting](Configuration-and-Scripting)
 
 **Project links**

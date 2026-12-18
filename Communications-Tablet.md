@@ -236,6 +236,8 @@ Marker rotation defaults to **Ctrl + drag** and Op Board marker resizing to **Al
 
 ## Command Overview
 
+See [Command Overview and Announcements](Command-Overview-and-Announcements) for permissions, audiences, acknowledgment tracking, setup attributes and scripting examples.
+
 The current implementation exposes Command Overview to leadership roles across Infantry, Armor, and Air. Battlefield Commanders receive a side-wide overview; other leaders receive information scoped to their own formation.
 
 Use it to inspect personnel/leadership entries, locations, active orders, and outstanding support, with links into BFT and Orders. This is a summary of shared records, not an automatic readiness assessment.
